@@ -36,6 +36,4 @@ Ora a Camada API ordena a Camada de Dados para recuperar informações, ora a Ca
 O banco de dados utilizado é o SQL Server 2019.<br />
 O EF (Entity Framework) Core 5 é usado para servir como um mapeador relacional de objeto (O/RM) e o C# versão 9 é a linguagem de programação usada no desenvolvimento da Camada de Dados.
 
-## Como contribuir para o projeto
-Para contribuir para o projeto, leia o arquivo [README](https://github.com/alexcar/CadastroBase/) para obter mais informações.
 
